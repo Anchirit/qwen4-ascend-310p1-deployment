@@ -1,0 +1,189 @@
+--- a/configs/overlay.sha256
++++ b/configs/overlay.sha256
+@@ -9,7 +9,7 @@
+ 1386050f43ed42969b0ce19f7ca778a7c7e96a053ae1d329d061473a3e627d79  vllm_ascend/_310p/models/qwen4_exp/execution.py
+ cf5a3ce967bdc7fc53d1e49a4bda4853b52422c10f086bd1d7c957af88d268ea  vllm_ascend/_310p/models/qwen4_exp/flat_kv.py
+ 0dfec2a60557de633ef7d0c031825482c921e852d4bb3147c61b48344eb07590  vllm_ascend/_310p/models/qwen4_exp/group_slots.py
+-d23963fcff88b48e4120a2bc431595cf0c34944f43b9cb6a4e0c7419c395cecc  vllm_ascend/_310p/models/qwen4_exp/model_state.py
++d74b8df95ed28c458dfcb3652cf23dd4d97b4d7f4dc0132a68aa7e868741c619  vllm_ascend/_310p/models/qwen4_exp/model_state.py
+ 81186c1ceaf418fe58b839f4984dedecb564f8d24fd53f6ec6f304ebc5a5ad39  vllm_ascend/_310p/models/qwen4_exp/page_select.py
+ 083736d21ca805a3ddda758cc81582a16d7d5cdc93f275d3a7404d633fc0759c  vllm_ascend/_310p/models/qwen4_exp/pair_scores.py
+ 567d9dde3d8ea43fafa69b00a05b74c1b2ad6628cda5554b34d84ed84b50371e  vllm_ascend/_310p/models/qwen4_exp/patch_metadata.py
+@@ -17,7 +17,7 @@
+ 2cabbdcae020762692a90485747e1953caec26114d837721d3330c47af9f539a  vllm_ascend/_310p/models/qwen4_exp/prefill.py
+ 1d7879657dedb7b9b8a09539e226a908d93f87936f9dd532bf0179492cec3fdb  vllm_ascend/_310p/models/qwen4_exp/prefill_slots.py
+ ae13dd59a87471f9b7a66cf47894d3287c74d70550b1683c988a490be912c2d6  vllm_ascend/_310p/models/qwen4_exp/qsa.py
+-3ab48d3c0d18fe881c457730e48a288b1a3e672f34e954a38cfa5f9919f5f33c  vllm_ascend/_310p/models/qwen4_exp/qsa_fallback.py
++efb405bd4ec0d191d9c0a6000451871a434844bddb7ff8ac3ed23449324c4eef  vllm_ascend/_310p/models/qwen4_exp/qsa_fallback.py
+ 3147d9c4bc009061805031b88852b7f3ac20c1385ebd54d52b1d46dfe99ba550  vllm_ascend/_310p/models/qwen4_exp/qsa_generic.py
+ c2bb12ceabe0359ddd3c91cef2d8daef5032209660a750c5571aa24d2891434c  vllm_ascend/_310p/models/qwen4_exp/qsa_long.py
+ 45bde6af49608b3198146ae3a6e6f60990138676d23969d09fc7287bf88d0ce9  vllm_ascend/_310p/models/qwen4_exp/qsa_pack.py
+@@ -25,7 +25,7 @@
+ 6309c260b2315a888d9af24301b3e7110c39a70ff35e301f73fb539a2cd80cf5  vllm_ascend/_310p/models/qwen4_exp/verify.py
+ 028f9af5b4793f2148494c611bb9322a56ffa9ad6376ba583f2f043179c764b0  vllm_ascend/_310p/ops/fla/chunk_gated_delta_rule.py
+ 673c8f12fcd129e03c5f8b62647f37e9121d4dc7609ea0ff7616a8e0c4b87504  vllm_ascend/_310p/quantization/methods/w8a8_dynamic.py
+-634ccbdee5bc193522d6769808d54e3126f94dd30a658bc75464164b26658259  vllm_ascend/_310p/worker/v2/model_runner.py
++c6fe988163f8c71382d3d7bc0a040be8fd1608a5a43ec5fa4d5ad3da5dc0e00c  vllm_ascend/_310p/worker/v2/model_runner.py
+ 704ffb07ef2c8d7f585f614ea1603d92a0b4e399381d452ba2e2c072204e49bc  vllm_ascend/_310p/worker/v2/spec_decode/mtp_speculator.py
+ 044592126b64fc1312d915b77fa06b3cf4cabc10b52eba36613550df1aae2bd7  vllm_ascend/models/qwen4_exp/hc_fused.py
+ 51d210783ca9bca7a74e674ea5790a815e9b271466db745d1fd2120962538a24  vllm_ascend/models/qwen4_exp/input_adapter.py
+@@ -33,6 +33,6 @@
+ 75b6601afd5e0708f974ad981b0908a84670ee85aa07f6111e9ffb27be375d3d  vllm_ascend/models/qwen4_exp/model_state.py
+ 858fcbe3e496da69bcba79272348299608b8fdd4c243db3a304d59881d9f1af2  vllm_ascend/models/qwen4_exp/ple.py
+ 23bbdc42b544b4274cab751f0a9b72dc99c2de3499980362c636d7366e92606d  vllm_ascend/models/qwen4_exp/ple_embedding.py
+-d5079476d1b2fea413286871c0b9812738ce3342434eee355124444f90c4709f  vllm_ascend/models/qwen4_exp/qsa.py
++395db6b08d19f936bbcb3268e3d5f736d4813733e42e173c81b0f3908463e2f7  vllm_ascend/models/qwen4_exp/qsa.py
+ d88a1c2804b5084bbdcaf8b557d9100f5114ac357f71d50b2a2cad3b61ed7df6  vllm_ascend/patch/platform/__init__.py
+ 2fc0bfa641fedfb97097efca484c991988860c73723fc88ab3d8ce5797531d46  vllm_ascend/patch/platform/patch_qwen4_moe_config.py
+--- a/vllm_ascend/_310p/models/qwen4_exp/model_state.py
++++ b/vllm_ascend/_310p/models/qwen4_exp/model_state.py
+@@ -22,7 +22,6 @@
+     def __init__(self, vllm_config, model, encoder_cache, device):
+         super().__init__(vllm_config, model, encoder_cache, device)
+         self._decode_graph = not vllm_config.model_config.enforce_eager
+-        self._prefix_graph_cache = vllm_config.cache_config.enable_prefix_caching
+         if not self._decode_graph:
+             return
+         budget = vllm_config.model_config.hf_text_config.indexer_budget
+@@ -257,12 +256,7 @@
+                 raw_base = raw_page.flatten().repeat_interleave(query_width) * ring_width
+                 history_slots.copy_(raw_base[:, None] +
+                                     (pos[:, None] - 3 + self._graph_ring_offsets) % ring_width)
+-                if self._prefix_graph_cache:
+-                    # Main and compressed KV share manager page IDs after layout validation.
+-                    # Even a masked write must stay off the reused, read-only prefix.
+-                    group_slots.copy_(main_slot // 4)
+-                else:
+-                    group_slots.copy_(group_rows.gather(1, (pos // 4).reshape(rows, query_width)).flatten())
++                group_slots.copy_(group_rows.gather(1, (pos // 4).reshape(rows, query_width)).flatten())
+                 raw_slots.copy_(raw_base + pos % ring_width)
+                 visible.copy_((pos + 1) // 4)
+                 completed.copy_((pos + 1) % 4 == 0)
+--- a/vllm_ascend/_310p/models/qwen4_exp/qsa_fallback.py
++++ b/vllm_ascend/_310p/models/qwen4_exp/qsa_fallback.py
+@@ -339,9 +339,6 @@
+     raw = raw.flatten(0, 1)
+     groups = groups.flatten(0, 1)
+     group_start = pos - (ratio - 1)
+-    prefix = getattr(getattr(indexer.raw_key_cache, 'cache_config', None), 'enable_prefix_caching', False)
+-    if prefix and prepared is None:
+-        raise ValueError('Prefix graph decode requires prepared private-slot metadata')
+     if prepared is None:
+         history_slots = raw_page * ring_width + (group_start + torch.arange(ratio - 1, device=pos.device)) % ring_width
+         group_slot = group_rows.index_select(0, pos // ratio)
+@@ -359,9 +356,6 @@
+     else:
+         rope_cache = _page_major_index_cache(rope_cache).flatten(0, 1)
+         anchor = rope_cache.index_select(0, history_slots[:1]).squeeze(1)
+-        if prefix:
+-            # Fresh rings may hold stale RoPE anchors until the group actually closes.
+-            anchor = torch.where(completed.view(1, 1), anchor, position_row.to(anchor.dtype))
+     compressed_key = indexer.normalize_compressed_keys(pooled, anchor)
+     groups.index_copy_(0, group_slot, torch.where(completed.view(1, 1, 1), compressed_key,
+                                                  groups.index_select(0, group_slot)))
+--- a/vllm_ascend/_310p/worker/v2/model_runner.py
++++ b/vllm_ascend/_310p/worker/v2/model_runner.py
+@@ -69,7 +69,7 @@
+     get_group_layer_layouts,
+     get_group_layout,
+ )
+-from vllm_ascend.core.kv_cache_interface import is_circular_kv_cache_spec, is_prefix_cacheable
++from vllm_ascend.core.kv_cache_interface import is_circular_kv_cache_spec
+ from vllm_ascend.ops.rotary_embedding import update_cos_sin
+ from vllm_ascend.patch.worker.patch_bind_kv_cache import bind_kv_cache_to_layers
+ from vllm_ascend.utils import (
+@@ -83,34 +83,6 @@
+ from vllm_ascend.worker.v2.model_runner import NPUModelRunner
+ 
+ _ATTENTION_BLOCK_SIZE_LIMIT = 128 * 128
+-
+-
+-def _check_qwen4_prefix_layout(cache, layout):
+-    """Check that a hit ends at a complete compressed group and recurrent checkpoint."""
+-    page = cache.block_size
+-    if (OPTIMIZED or cache.mamba_cache_mode != "align" or not page or page % 4
+-            or getattr(layout, "hash_block_size", None) not in (None, page)
+-            or getattr(layout, "cache_hit_alignment_tokens", None) not in (None, page)):
+-        raise ValueError("Qwen4 prefix caching needs generic whole pages and Mamba align mode")
+-    has_recurrent = False
+-    ring_groups, kv_groups = set(), set()
+-    for group_id, group in enumerate(layout.kv_cache_groups):
+-        for spec in get_group_layer_layouts(group).values():
+-            if is_circular_kv_cache_spec(spec):
+-                if is_prefix_cacheable(spec) or page % spec.block_size:
+-                    raise ValueError("Qwen4 raw-key rings must be private and divide a cache page")
+-                ring_groups.add(group_id)
+-                continue
+-            if not is_prefix_cacheable(spec) or spec.block_size != page:
+-                raise ValueError("Qwen4 K/V, compressed keys and recurrent states must share a page boundary")
+-            if isinstance(spec, MambaSpec):
+-                if spec.mamba_cache_mode != "align" or getattr(spec, "num_prefill_checkpoint_blocks", 0):
+-                    raise ValueError("Qwen4 needs recurrent checkpoints at chunk ends")
+-                has_recurrent = True
+-            else:
+-                kv_groups.add(group_id)
+-    if not has_recurrent or len(ring_groups) != 1 or len(kv_groups) != 1 or ring_groups & kv_groups:
+-        raise ValueError("Qwen4 needs one shared K/V and compressed-key group and a private ring group")
+ 
+ 
+ def _post_update_cpu(
+@@ -829,13 +801,7 @@
+     def update_requests(self, scheduler_output: SchedulerOutput) -> None:
+         copies = scheduler_output.kv_cache_block_copies
+         if copies:
+-            if self.cache_config.enable_prefix_caching:
+-                raise ValueError("Qwen4 prefix caching supports only whole pages without copy-on-write")
+             raise ValueError('P38 forbids copy-on-write')
+-        if self.cache_config.enable_prefix_caching:
+-            for request in scheduler_output.scheduled_new_reqs:
+-                if request.num_computed_tokens % self.cache_config.block_size:
+-                    raise ValueError("Cannot restore Qwen4 recurrent state from a partial prefix page")
+         pending_copies: list[KVCacheBlockCopy] | None = None
+         if copies:
+             pending_copies = self._dedupe_kv_cache_block_copies(copies)
+@@ -872,8 +838,6 @@
+         """Allocate 310P attention caches as NZ and hybrid Mamba caches as ND."""
+         kv_cache_config = deepcopy(kv_cache_config)
+         self.kv_cache_config = kv_cache_config
+-        if self.cache_config.enable_prefix_caching:
+-            _check_qwen4_prefix_layout(self.cache_config, kv_cache_config)
+ 
+         block_sizes = []
+         max_num_blocks_per_group = []
+@@ -961,13 +925,6 @@
+             for attn_group in groups:
+                 for builder in attn_group.metadata_builders:
+                     builder.block_table_is_kernel_granular = True
+-                    if (self.cache_config.enable_prefix_caching
+-                            and attn_group.backend.get_name() == "QWEN4_EXP_QSA_INDEXER"
+-                            and not builder.is_circular_buffer):
+-                        spec = attn_group.kv_cache_spec
+-                        if spec.num_states * builder.compress_ratio != spec.block_size:
+-                            raise ValueError("Compressed QSA slots must fill one manager page")
+-                        builder.storage_block_size = spec.num_states
+         if self.speculator is not None:
+             self.speculator.init_cudagraph_manager(cudagraph_mode)
+ 
+--- a/vllm_ascend/models/qwen4_exp/qsa.py
++++ b/vllm_ascend/models/qwen4_exp/qsa.py
+@@ -1225,18 +1225,13 @@
+                 or vllm_config.parallel_config.decode_context_parallel_size != 1
+                 or not supported_spec
+                 or (not vllm_config.model_config.enforce_eager and not graph_decode)
++                or vllm_config.cache_config.enable_prefix_caching
+                 or vllm_config.kv_transfer_config is not None
+             ):
+                 raise ValueError(
+-                    "310P Qwen4 requires local KV. "
++                    "310P Qwen4 requires local KV without prefix cache. "
+                     f"Use eager or FULL_DECODE_ONLY and at most {max_drafts} MTP drafts."
+                 )
+-            if vllm_config.cache_config.enable_prefix_caching and (
+-                OPTIMIZED or tp != 1 or speculative is not None
+-                or (not vllm_config.model_config.enforce_eager and not graph_decode)
+-                or vllm_config.cache_config.mamba_cache_mode != "align"
+-            ):
+-                raise ValueError("310P Qwen4 prefix caching requires generic TP1 eager or decode-only graph, Mamba align, and no MTP")
+         effective_cache_dtype = upstream_qsa.qsa_kv_cache_dtype(vllm_config.cache_config, prefix)
+         kv_format = resolve_qsa_kv_cache_format(quant_config, prefix, effective_cache_dtype=effective_cache_dtype)
+         indexer_format = resolve_qsa_indexer_format(quant_config, prefix, main_format=kv_format)

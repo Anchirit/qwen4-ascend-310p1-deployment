@@ -1,0 +1,17 @@
+vllm_ascend/_310p/ops/fla/chunk_gated_delta_rule.py
+vllm_ascend/_310p/fused_moe/grouped_topk_router.py
+vllm_ascend/_310p/models
+vllm_ascend/_310p/attention/gdn_310.py
+vllm_ascend/_310p/kv_block_zeroer.py
+vllm_ascend/_310p/worker/v2/model_runner.py
+vllm_ascend/_310p/worker/v2/spec_decode/mtp_speculator.py
+vllm_ascend/models/qwen4_exp/model.py
+vllm_ascend/models/qwen4_exp/model_state.py
+vllm_ascend/models/qwen4_exp/ple.py
+vllm_ascend/models/qwen4_exp/ple_embedding.py
+vllm_ascend/models/qwen4_exp/qsa.py
+vllm_ascend/models/qwen4_exp/hc_fused.py
+vllm_ascend/models/qwen4_exp/input_adapter.py
+vllm_ascend/patch/platform/__init__.py
+vllm_ascend/patch/platform/patch_qwen4_moe_config.py
+vllm_ascend/_310p/quantization/methods/w8a8_dynamic.py
